@@ -12,7 +12,7 @@ pipeline {
 
         stage('Install Dependencies') {
             steps {
-                bat 'py -m pip install pytest'
+                bat '"C:\Users\Kishan R\AppData\Local\Programs\Python\Python314\python.exe" -m pip install pytest'
             }
         }
 
